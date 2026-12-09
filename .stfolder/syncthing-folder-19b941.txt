@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: 7g7vx-vaxxq
+created: 2026-12-09T15:05:24Z
