@@ -1,0 +1,12 @@
+{
+    "validation": {
+        "non_empty_rate": 1.0,
+        "mean_token_f1": 0.38049082489613023,
+        "mean_response_length": 106.16
+    },
+    "test": {
+        "non_empty_rate": 1.0,
+        "mean_token_f1": 0.350489656636945,
+        "mean_response_length": 107.68
+    }
+}
