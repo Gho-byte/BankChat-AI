@@ -1,3 +1,10 @@
 testing_zone/
 .stfolder/
 outputs/checkpoints/
+
+# Generated training artifacts and model weights
+outputs/
+*.safetensors
+*.pt
+*.pth
+*.bin
